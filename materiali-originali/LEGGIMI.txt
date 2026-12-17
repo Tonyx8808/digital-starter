@@ -1,0 +1,4 @@
+Materiali sorgente del corso DIGITAL STARTER.
+Le presentazioni PowerPoint sono state usate per estrarre i testi didattici inseriti nel visualizzatore web.
+Gli archivi ZIP conservano materiali e laboratori originali, inclusi eventuali file destinati al docente.
+Questa cartella è fuori da public/ e non viene esposta come contenuto statico del sito.

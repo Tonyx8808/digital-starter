@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01",
+    "slug": "01",
+    "title": "Fondamenti di informatica e computer",
+    "short": "Fondamenti e computer",
+    "date": "16 gennaio 2027",
+    "description": "Scopri che cos'è l'informatica, come funziona un computer e come vengono gestite le informazioni digitali.",
+    "topics": [
+      "Storia del calcolo",
+      "Hardware e software",
+      "Bit e Byte",
+      "Input e Output",
+      "CPU, RAM e archiviazione",
+      "Sistema operativo e file"
+    ],
+    "color": "violet",
+    "slides": 51,
+    "duration": "2 ore"
+  },
+  {
+    "id": "02",
+    "slug": "02",
+    "title": "Utilizzo della tastiera",
+    "short": "La tastiera",
+    "date": "23 gennaio 2027",
+    "description": "Conosci i tasti, le combinazioni, la postura corretta e le tecniche per digitare in modo efficace.",
+    "topics": [
+      "Zone della tastiera",
+      "Tasti e combinazioni",
+      "Scorciatoie Windows",
+      "Ergonomia",
+      "Digitazione e accessibilità"
+    ],
+    "color": "cyan",
+    "slides": 45,
+    "duration": "2 ore"
+  },
+  {
+    "id": "03",
+    "slug": "03",
+    "title": "Internet e sicurezza",
+    "short": "Internet e sicurezza",
+    "date": "30 gennaio 2027",
+    "description": "Esplora la rete, il Web e i browser; impara a proteggere account, dispositivi e dati personali.",
+    "topics": [
+      "Internet e Web",
+      "IP, DNS e URL",
+      "Browser e ricerca",
+      "Password e MFA",
+      "Phishing e malware",
+      "Privacy e impronta digitale"
+    ],
+    "color": "blue",
+    "slides": 47,
+    "duration": "2 ore"
+  },
+  {
+    "id": "04",
+    "slug": "04",
+    "title": "Comunicazione digitale e netiquette",
+    "short": "Comunicazione digitale",
+    "date": "6 febbraio 2027",
+    "description": "Scegli il canale giusto, scrivi messaggi efficaci e comunica online con rispetto e responsabilità.",
+    "topics": [
+      "Email e allegati",
+      "Chat e videoconferenze",
+      "Netiquette",
+      "Cyberbullismo",
+      "Privacy e consenso",
+      "Identità digitale"
+    ],
+    "color": "pink",
+    "slides": 45,
+    "duration": "2 ore"
+  },
+  {
+    "id": "05",
+    "slug": "05",
+    "title": "Microsoft 365: Word, Excel e PowerPoint",
+    "short": "Microsoft Office",
+    "date": "13 febbraio 2027",
+    "description": "Realizza documenti, organizza dati e costruisci presentazioni attraverso un laboratorio digitale integrato.",
+    "topics": [
+      "Word: documenti",
+      "Excel: formule e grafici",
+      "PowerPoint: presentazioni",
+      "Salvataggio ed esportazione",
+      "Progetto finale"
+    ],
+    "color": "orange",
+    "slides": 53,
+    "duration": "2 ore"
+  },
+  {
+    "id": "06",
+    "slug": "06",
+    "title": "Intelligenza artificiale",
+    "short": "AI · percorso extra",
+    "date": "Percorso aggiuntivo",
+    "description": "Un approfondimento aggiuntivo per capire l'AI, i modelli linguistici e come usare gli strumenti in modo critico e responsabile.",
+    "topics": [
+      "AI tradizionale e generativa",
+      "Machine learning e deep learning",
+      "Reti neurali e LLM",
+      "Prompt efficaci",
+      "Bias, deepfake e verifica",
+      "Privacy e uso responsabile"
+    ],
+    "color": "purple",
+    "slides": 21,
+    "duration": "Percorso extra"
+  }
+]
